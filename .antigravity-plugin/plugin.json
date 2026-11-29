@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "good-brain",
+  "displayName": "good-brain",
+  "version": "0.1.0",
+  "description": "Skills that help an AI agent think well about input: take good feedback, push back on weak feedback.",
+  "suggestedPrompts": [
+    "Sort these comments about my project: what to fix, what needs evidence, what to decline.",
+    "Triage this GitHub issue list and draft short replies.",
+    "Which of these comments is a real bug and which is a guess?"
+  ],
+  "author": {
+    "name": "ninkld804-dev",
+    "url": "https://github.com/ninkld804-dev"
+  },
+  "homepage": "https://github.com/ninkld804-dev/good-brain",
+  "repository": "https://github.com/ninkld804-dev/good-brain",
+  "license": "MIT",
+  "keywords": [
+    "thinking",
+    "feedback",
+    "triage",
+    "community",
+    "agent-skills"
+  ]
+}

@@ -1,0 +1,8 @@
+.env
+*.key
+__pycache__/
+*.pyc
+.DS_Store
+# Private test files stay local
+local/
+skills/*/local/

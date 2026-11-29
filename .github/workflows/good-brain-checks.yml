@@ -1,0 +1,42 @@
+name: good-brain-checks
+
+on:
+  push:
+  pull_request:
+
+# Least privilege: the checks only need to read the repository.
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Unit tests
+        run: python skills/feedback-triage/scripts/tests/test_scripts.py
+
+      - name: Mutation check
+        run: python skills/feedback-triage/scripts/tests/mutation_check.py
+
+      - name: Check the report template
+        run: python skills/feedback-triage/scripts/check_triage.py skills/feedback-triage/assets/report-template.md
+
+      - name: Validate JSON files
+        run: |
+          python - <<'PY'
+          import glob, json
+          files = set(glob.glob("**/*.json", recursive=True) + glob.glob(".*/**/*.json", recursive=True))
+          files |= {"gemini-extension.json", "package.json"}
+          for f in sorted(files):
+              json.load(open(f, encoding="utf-8"))
+              print("ok", f)
+          PY

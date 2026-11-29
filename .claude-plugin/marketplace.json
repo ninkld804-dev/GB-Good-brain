@@ -1,0 +1,13 @@
+{
+  "name": "good-brain",
+  "owner": {
+    "name": "ninkld804-dev"
+  },
+  "plugins": [
+    {
+      "name": "good-brain",
+      "source": "./",
+      "description": "Skills that help an AI agent think well about input: take good feedback, push back on weak feedback."
+    }
+  ]
+}
