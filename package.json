@@ -3,7 +3,7 @@
   "private": true,
   "description": "Skills that help an AI agent think well about input: take good feedback, push back on weak feedback.",
   "license": "MIT",
-  "repository": "github:ninkld804-dev/good-brain",
+  "repository": "github:ninkld804-dev/gb-good-brain",
   "keywords": [
     "pi-package",
     "thinking",

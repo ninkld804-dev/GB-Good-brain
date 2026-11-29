@@ -6,7 +6,7 @@
     "name": "ninkld804-dev",
     "url": "https://github.com/ninkld804-dev"
   },
-  "repository": "https://github.com/ninkld804-dev/good-brain",
+  "repository": "https://github.com/ninkld804-dev/gb-good-brain",
   "license": "MIT",
   "keywords": [
     "thinking",
@@ -15,5 +15,5 @@
     "community",
     "agent-skills"
   ],
-  "homepage": "https://github.com/ninkld804-dev/good-brain"
+  "homepage": "https://github.com/ninkld804-dev/gb-good-brain"
 }

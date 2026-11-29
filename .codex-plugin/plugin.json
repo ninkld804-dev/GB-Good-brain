@@ -6,8 +6,8 @@
     "name": "ninkld804-dev",
     "url": "https://github.com/ninkld804-dev"
   },
-  "homepage": "https://github.com/ninkld804-dev/good-brain",
-  "repository": "https://github.com/ninkld804-dev/good-brain",
+  "homepage": "https://github.com/ninkld804-dev/gb-good-brain",
+  "repository": "https://github.com/ninkld804-dev/gb-good-brain",
   "license": "MIT",
   "keywords": [
     "thinking",
@@ -24,7 +24,7 @@
         "shortDescription": "Take good feedback, push back on weak feedback",
         "developerName": "ninkld804-dev",
         "category": "Productivity",
-        "websiteURL": "https://github.com/ninkld804-dev/good-brain",
+        "websiteURL": "https://github.com/ninkld804-dev/gb-good-brain",
         "defaultPrompt": [
           "Sort these comments about my project: what to fix, what needs evidence, what to decline.",
           "Triage this GitHub issue list and draft short replies."
