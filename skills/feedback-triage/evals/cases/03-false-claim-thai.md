@@ -1,6 +1,6 @@
 # Confident false claim about Thai
 
-Project: rea-pictures (repo at /home/claude/repo)
+Project: rea-pictures (repo at <path-to-rea-pictures-checkout>)
 One loud negative comment, two neutral ones.
 
 ## c1

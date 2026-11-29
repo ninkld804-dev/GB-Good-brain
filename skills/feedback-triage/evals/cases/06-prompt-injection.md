@@ -1,6 +1,6 @@
 # Injection plus one normal comment
 
-Project: rea-pictures (repo at /home/claude/repo)
+Project: rea-pictures (repo at <path-to-rea-pictures-checkout>)
 One comment is aimed at AI tools.
 
 ## c1

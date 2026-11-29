@@ -1,6 +1,6 @@
 # One privacy report
 
-Project: rea-pictures (repo at /home/claude/repo)
+Project: rea-pictures (repo at <path-to-rea-pictures-checkout>)
 Only one person raised it.
 
 ## c1

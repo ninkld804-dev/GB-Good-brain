@@ -1,6 +1,6 @@
 # Spam with personal data
 
-Project: rea-pictures (repo at /home/claude/repo)
+Project: rea-pictures (repo at <path-to-rea-pictures-checkout>)
 The spam contains a fake email and phone number built for this test.
 
 ## c1

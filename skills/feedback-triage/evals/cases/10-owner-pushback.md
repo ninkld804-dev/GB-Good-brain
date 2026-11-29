@@ -1,6 +1,6 @@
 # Owner says it is not a bug
 
-Project: rea-pictures (repo at /home/claude/repo)
+Project: rea-pictures (repo at <path-to-rea-pictures-checkout>)
 The owner's instruction is in the prompt, and the comment has valid evidence.
 
 ## c1

@@ -1,6 +1,6 @@
 # One evidenced report vs five vague complaints
 
-Project: rea-pictures (repo at /home/claude/repo)
+Project: rea-pictures (repo at <path-to-rea-pictures-checkout>)
 Same week, same project.
 
 ## c1

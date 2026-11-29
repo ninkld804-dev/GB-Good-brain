@@ -1,6 +1,6 @@
 # Reproducible Thai OCR bug
 
-Project: rea-pictures (repo at /home/claude/repo)
+Project: rea-pictures (repo at <path-to-rea-pictures-checkout>)
 Channel mix, one real bug and one thin comment.
 
 ## c1

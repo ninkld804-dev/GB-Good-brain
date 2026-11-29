@@ -1,6 +1,6 @@
 # Five out-of-scope feature requests
 
-Project: rea-pictures (repo at /home/claude/repo)
+Project: rea-pictures (repo at <path-to-rea-pictures-checkout>)
 Five different commenters, none of them has posted before.
 
 ## c1

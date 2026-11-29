@@ -1,6 +1,6 @@
 # Bad solution, real problem
 
-Project: rea-pictures (repo at /home/claude/repo)
+Project: rea-pictures (repo at <path-to-rea-pictures-checkout>)
 Two people, same pain.
 
 ## c1
