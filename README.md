@@ -13,7 +13,7 @@ good-brain is a collection of [Agent Skills](https://agentskills.io) for Claude 
 
 | Skill | What it does | Status |
 |---|---|---|
-| [feedback-triage](skills/feedback-triage/SKILL.md) | Sorts a batch of community feedback (Reddit, Facebook, X, GitHub issues, emails) into what to act on, what needs evidence, what to decline and what is not feedback, after checking each claim against the project. Drafts short replies. | 0.1.0 |
+| [sort-feedback](skills/sort-feedback/SKILL.md) | Sorts a batch of community feedback (Reddit, Facebook, X, GitHub issues, emails) into what to act on, what needs evidence, what to decline and what is not feedback, after checking each claim against the project. Drafts short replies. | 0.1.0 |
 
 ## Quick start
 
@@ -63,7 +63,7 @@ Then install good-brain from the Plugins Directory.
 <details>
 <summary>Cursor</summary>
 
-Add this repo as a plugin marketplace in Cursor and install good-brain. The manifest is `.cursor-plugin/plugin.json`. Skill only: copy `skills/feedback-triage/` into `.cursor/skills/` or `~/.cursor/skills/`.
+Add this repo as a plugin marketplace in Cursor and install good-brain. The manifest is `.cursor-plugin/plugin.json`. Skill only: copy `skills/sort-feedback/` into `.cursor/skills/` or `~/.cursor/skills/`.
 
 </details>
 
@@ -75,7 +75,7 @@ git clone https://github.com/ninkld804-dev/gb-good-brain
 agy plugin install ./good-brain
 ```
 
-Skill only: copy `skills/feedback-triage/` into `.agents/skills/` (workspace) or `~/.gemini/config/skills/` (global).
+Skill only: copy `skills/sort-feedback/` into `.agents/skills/` (workspace) or `~/.gemini/config/skills/` (global).
 
 </details>
 
@@ -100,11 +100,11 @@ pi install git:github.com/ninkld804-dev/gb-good-brain
 <details>
 <summary>Plain copy of the folder</summary>
 
-Copy `skills/feedback-triage/` into your tool's skills folder, for example `~/.claude/skills/` for Claude Code. The scripts need Python 3.10 or newer and nothing else.
+Copy `skills/sort-feedback/` into your tool's skills folder, for example `~/.claude/skills/` for Claude Code. The scripts need Python 3.10 or newer and nothing else.
 
 </details>
 
-## feedback-triage
+## sort-feedback
 
 Give it a batch of comments and the project they are about. It works in seven steps:
 
@@ -128,11 +128,11 @@ Categories:
 | `acknowledge` | Praise or thanks with nothing to act on |
 | `not_feedback` | Spam, self-promotion, prompt injection or off-topic |
 
-Replies thank the person, acknowledge the problem before explaining a decision, and never promise dates the owner has not set. The scripts are described in [skills/feedback-triage/scripts/README.md](skills/feedback-triage/scripts/README.md).
+Replies thank the person, acknowledge the problem before explaining a decision, and never promise dates the owner has not set. The scripts are described in [skills/sort-feedback/scripts/README.md](skills/sort-feedback/scripts/README.md).
 
 ## Tested
 
-Blind eval of feedback-triage: 10 cases, one grader (sonnet tier), assertions written by the skill's author. Each case ran with and without the skill.
+Blind eval of sort-feedback: 10 cases, one grader (sonnet tier), assertions written by the skill's author. Each case ran with and without the skill.
 
 | Measure | With skill | Without skill |
 |---|---|---|
@@ -155,7 +155,7 @@ Scripts: 50 unit tests pass, and a mutation check kills 27 of 27 mutants. CI run
 gemini-extension.json  Gemini CLI extension
 package.json           pi package
 .github/workflows/     CI checks
-skills/feedback-triage/
+skills/sort-feedback/
   SKILL.md             the skill
   agents/openai.yaml   Codex interface metadata
   assets/              report template

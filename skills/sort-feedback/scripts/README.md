@@ -1,4 +1,4 @@
-# feedback-triage helper scripts
+# sort-feedback helper scripts
 
 Python 3.10+, standard library only, no shell calls. Both scripts work from any
 working directory. Their output is a set of hints for a human or agent

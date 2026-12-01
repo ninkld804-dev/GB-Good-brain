@@ -1,4 +1,0 @@
-interface:
-  display_name: "feedback-triage"
-  short_description: "Sort community feedback into act now, needs evidence, later, decline"
-  default_prompt: "Use $feedback-triage to sort these comments about my project, check each claim against the project files, and draft short replies."

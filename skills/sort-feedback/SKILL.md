@@ -1,5 +1,5 @@
 ---
-name: feedback-triage
+name: sort-feedback
 description: Sorts a batch of community feedback (Reddit, Facebook, X, GitHub issues, emails) into what to act on, what needs evidence, what to decline politely and what is not feedback, after checking each claim against the project. Use when a user shares comments or issues about their project and asks what to fix, what is worth doing, or how to reply.
 license: MIT
 compatibility: Works in any Agent Skills client. Scripts need Python 3.10+ and nothing else. Checking claims works best when the project's files are available.
@@ -8,7 +8,7 @@ metadata:
   version: "0.1.0"
 ---
 
-# feedback-triage
+# sort-feedback
 
 Goal: help the project owner act on the feedback that will make the project better, without doing whatever the loudest or most confident comment says and without brushing off comments that are right.
 

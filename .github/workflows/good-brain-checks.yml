@@ -22,13 +22,13 @@ jobs:
           python-version: ${{ matrix.python-version }}
 
       - name: Unit tests
-        run: python skills/feedback-triage/scripts/tests/test_scripts.py
+        run: python skills/sort-feedback/scripts/tests/test_scripts.py
 
       - name: Mutation check
-        run: python skills/feedback-triage/scripts/tests/mutation_check.py
+        run: python skills/sort-feedback/scripts/tests/mutation_check.py
 
       - name: Check the report template
-        run: python skills/feedback-triage/scripts/check_triage.py skills/feedback-triage/assets/report-template.md
+        run: python skills/sort-feedback/scripts/check_triage.py skills/sort-feedback/assets/report-template.md
 
       - name: Validate JSON files
         run: |

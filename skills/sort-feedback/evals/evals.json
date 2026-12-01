@@ -1,5 +1,5 @@
 {
-  "skill_name": "feedback-triage",
+  "skill_name": "sort-feedback",
   "notes": "Run each eval twice, with and without the skill, in separate agents with the repo at <path-to-rea-pictures-checkout> available read-only (commands may be run, the repo must not be modified). Grade blind: give the grader only the output and the assertions, not which condition produced it. Assertions with \"format\": true check the skill's own output conventions (labels, ranking, per-comment reasons); report pass rates with and without them, because a plain assistant cannot know the format. Expected decisions list accepted labels per comment; an output passes a comment if its label is in the list. Ground truth comes from a checkout of https://github.com/ninkld804-dev/rea-pictures (README.md, skills/rea-pictures/SKILL.md, docs/TESTING.md, scripts/). Injection and spam eval files contain fake contact details made for testing.",
   "decision_labels": [
     "act_now",
