@@ -1,12 +1,15 @@
 {
   "name": "good-brain",
   "private": true,
-  "description": "Skills that help an AI agent think well about input: take good feedback, push back on weak feedback.",
+  "description": "Four small skills that help an AI agent check its work before saying done, ask when it matters, judge claims by evidence and sort community feedback.",
   "license": "MIT",
   "repository": "github:ninkld804-dev/gb-good-brain",
   "keywords": [
     "pi-package",
     "thinking",
+    "verification",
+    "clarifying-questions",
+    "sycophancy",
     "feedback",
     "triage",
     "community",

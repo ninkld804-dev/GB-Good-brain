@@ -21,13 +21,19 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
 
-      - name: Unit tests
+      - name: Lint skills
+        run: python scripts/lint_skills.py
+
+      - name: Linter tests
+        run: python scripts/test_lint_skills.py
+
+      - name: sort-feedback unit tests
         run: python skills/sort-feedback/scripts/tests/test_scripts.py
 
-      - name: Mutation check
+      - name: sort-feedback mutation check
         run: python skills/sort-feedback/scripts/tests/mutation_check.py
 
-      - name: Check the report template
+      - name: Check the sort-feedback report template
         run: python skills/sort-feedback/scripts/check_triage.py skills/sort-feedback/assets/report-template.md
 
       - name: Validate JSON files

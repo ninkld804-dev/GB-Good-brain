@@ -7,7 +7,7 @@
     {
       "name": "good-brain",
       "source": "./",
-      "description": "Skills that help an AI agent think well about input: take good feedback, push back on weak feedback."
+      "description": "Four small skills that help an AI agent check its work before saying done, ask when it matters, judge claims by evidence and sort community feedback."
     }
   ]
 }

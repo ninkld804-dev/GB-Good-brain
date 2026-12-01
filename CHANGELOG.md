@@ -2,6 +2,19 @@
 
 Newest first.
 
+## 0.2.0: 2026-12-01
+
+Added
+- `check-before-done`, `ask-when-it-matters` and `judge-by-evidence`, built from a literature review. Key sources include METR's reward-hacking report and ImpossibleBench (check-before-done), Huang et al. and Stechly et al. on self-correction (check-before-done), Ambig-DS and Zhang and Choi on clarifying questions (ask-when-it-matters), and Sharma et al., Laban et al. (FlipFlop) and Kim and Khashabi on sycophancy (judge-by-evidence). Each skill lists its sources in `references/evidence.md`.
+- `scripts/lint_skills.py`, a standard-library linter for every `SKILL.md`, with unit tests, run in CI.
+
+Changed
+- `feedback-triage` is now `sort-feedback`. Behavior is unchanged.
+- Manifests and descriptions now cover all four skills.
+
+Tests
+- The three new skills are untested so far. Results will be added when their evals have run.
+
 ## 0.1.0: 2026-11-29
 
 Initial release of the good-brain collection with one skill, feedback-triage.

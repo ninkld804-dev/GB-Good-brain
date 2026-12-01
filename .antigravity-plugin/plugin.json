@@ -2,12 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "good-brain",
   "displayName": "good-brain",
-  "version": "0.1.0",
-  "description": "Skills that help an AI agent think well about input: take good feedback, push back on weak feedback.",
+  "version": "0.2.0",
+  "description": "Four small skills that help an AI agent check its work before saying done, ask when it matters, judge claims by evidence and sort community feedback.",
   "suggestedPrompts": [
-    "Sort these comments about my project: what to fix, what needs evidence, what to decline.",
-    "Triage this GitHub issue list and draft short replies.",
-    "Which of these comments is a real bug and which is a guess?"
+    "Check this work before you tell me it is done.",
+    "Ask me only the questions that change the result before you start.",
+    "Am I right about this? Judge it by the evidence.",
+    "Sort these comments about my project: what to fix, what needs evidence, what to decline."
   ],
   "author": {
     "name": "ninkld804-dev",
@@ -18,6 +19,9 @@
   "license": "MIT",
   "keywords": [
     "thinking",
+    "verification",
+    "clarifying-questions",
+    "sycophancy",
     "feedback",
     "triage",
     "community",

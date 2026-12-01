@@ -1,19 +1,24 @@
 # GB-Good-Brain
 
-Skills that help an AI agent think well about input: take good feedback, push back on weak feedback.
+AI agents tend to finish work without really checking it, to skip what they do not understand, and to agree with everything you say. Tell them to stop agreeing and many swing to disagreeing with everything. GB is four small skills that push the other way: check before you say done, ask when it matters, judge by evidence, and sort feedback by what the evidence supports.
 
 [![CI](https://github.com/ninkld804-dev/gb-good-brain/actions/workflows/good-brain-checks.yml/badge.svg)](https://github.com/ninkld804-dev/gb-good-brain/actions/workflows/good-brain-checks.yml)
-![version 0.1.0](https://img.shields.io/badge/version-0.1.0-informational)
+![version 0.2.0](https://img.shields.io/badge/version-0.2.0-informational)
 ![MIT license](https://img.shields.io/badge/license-MIT-green)
 [![Agent Skill](https://img.shields.io/badge/format-Agent%20Skill-blueviolet)](https://agentskills.io)
 
-good-brain is a collection of [Agent Skills](https://agentskills.io) for Claude Code, Codex, Cursor, Gemini CLI and other agents. Each skill covers one habit of good thinking. The collection has one skill so far.
+good-brain is a collection of [Agent Skills](https://agentskills.io) for Claude Code, Codex, Cursor, Gemini CLI and other agents. Each skill covers one habit of good thinking.
 
 ## Skills
 
-| Skill | What it does | Status |
+| Skill | What it does | When it is used |
 |---|---|---|
-| [sort-feedback](skills/sort-feedback/SKILL.md) | Sorts a batch of community feedback (Reddit, Facebook, X, GitHub issues, emails) into what to act on, what needs evidence, what to decline and what is not feedback, after checking each claim against the project. Drafts short replies. | 0.1.0 |
+| [check-before-done](skills/check-before-done/SKILL.md) | Has the agent define what done means first, verify against real evidence and report plainly what it did and did not check. | Before the agent says a task is finished, and when it hands back code, documents, data, research or a subagent's work. |
+| [ask-when-it-matters](skills/ask-when-it-matters/SKILL.md) | Has the agent look for answers itself, ask only the few questions that change the result and state every assumption it makes. | When a request is unclear, has missing details or can be read more than one way. |
+| [judge-by-evidence](skills/judge-by-evidence/SKILL.md) | Keeps the agent's position tied to evidence, not to who pushes or how sure they sound. | When you state something as fact, push back on an answer, ask "are you sure?" or ask for honest feedback. |
+| [sort-feedback](skills/sort-feedback/SKILL.md) | Sorts a batch of community feedback into what to act on, what needs evidence, what to decline and what is not feedback, after checking each claim against the project. | When you share comments or issues about your project and ask what to fix or how to reply. |
+
+sort-feedback was called feedback-triage in 0.1.0.
 
 ## Quick start
 
@@ -21,7 +26,7 @@ good-brain is a collection of [Agent Skills](https://agentskills.io) for Claude 
 npx skills add ninkld804-dev/gb-good-brain --global --agent '*'
 ```
 
-Then paste or attach your comments and ask:
+Then ask for the habit you want, for example:
 
 > Here are comments about my project. Which should I act on, which need evidence, which should I decline, and which are not feedback? Draft short replies where useful.
 
@@ -29,7 +34,7 @@ Other ways to install are [below](#install).
 
 ## Install
 
-The skills follow the open [Agent Skills](https://agentskills.io) format, so any tool that reads `SKILL.md` can use them. The repo also ships plugin manifests for the tools below. No skill here uses custom subagents.
+The four skills follow the open [Agent Skills](https://agentskills.io) format, so any tool that reads `SKILL.md` can use them. The repo also ships plugin manifests for the tools below. No skill here uses custom subagents.
 
 ### Any agent (skills CLI)
 
@@ -63,7 +68,7 @@ Then install good-brain from the Plugins Directory.
 <details>
 <summary>Cursor</summary>
 
-Add this repo as a plugin marketplace in Cursor and install good-brain. The manifest is `.cursor-plugin/plugin.json`. Skill only: copy `skills/sort-feedback/` into `.cursor/skills/` or `~/.cursor/skills/`.
+Add this repo as a plugin marketplace in Cursor and install good-brain. The manifest is `.cursor-plugin/plugin.json`. Skill only: copy the folders in `skills/` into `.cursor/skills/` or `~/.cursor/skills/`.
 
 </details>
 
@@ -75,7 +80,7 @@ git clone https://github.com/ninkld804-dev/gb-good-brain
 agy plugin install ./good-brain
 ```
 
-Skill only: copy `skills/sort-feedback/` into `.agents/skills/` (workspace) or `~/.gemini/config/skills/` (global).
+Skill only: copy the folders in `skills/` into `.agents/skills/` (workspace) or `~/.gemini/config/skills/` (global).
 
 </details>
 
@@ -100,7 +105,7 @@ pi install git:github.com/ninkld804-dev/gb-good-brain
 <details>
 <summary>Plain copy of the folder</summary>
 
-Copy `skills/sort-feedback/` into your tool's skills folder, for example `~/.claude/skills/` for Claude Code. The scripts need Python 3.10 or newer and nothing else.
+Copy the folders in `skills/` into your tool's skills folder, for example `~/.claude/skills/` for Claude Code. The scripts need Python 3.10 or newer and nothing else.
 
 </details>
 
@@ -142,7 +147,11 @@ Blind eval of sort-feedback: 10 cases, one grader (sonnet tier), assertions writ
 
 The baseline already resisted prompt injection and owner pushback. The gain comes from grounding claims in the project's files and from completeness. Format checks reward the skill's own output conventions, which a plain assistant cannot know, so the second row is the fairer comparison. With one grader and author-written assertions, treat these numbers as a first signal.
 
-Scripts: 50 unit tests pass, and a mutation check kills 27 of 27 mutants. CI runs both on Python 3.10 and 3.12.
+Scripts: 50 unit tests pass, and a mutation check kills 27 of 27 mutants.
+
+check-before-done, ask-when-it-matters and judge-by-evidence are untested so far. Each ships with eval cases and trigger queries, and results will be added here once they have run.
+
+The repository linter (`scripts/lint_skills.py`) checks the structure of every skill, and CI runs it with its tests and the sort-feedback tests on Python 3.10 and 3.12.
 
 ## Repository layout
 
@@ -155,13 +164,15 @@ Scripts: 50 unit tests pass, and a mutation check kills 27 of 27 mutants. CI run
 gemini-extension.json  Gemini CLI extension
 package.json           pi package
 .github/workflows/     CI checks
-skills/sort-feedback/
+scripts/               lint_skills.py and its tests
+skills/<name>/
   SKILL.md             the skill
   agents/openai.yaml   Codex interface metadata
+  references/          evidence and methods
+  evals/               eval prompts and trigger queries
+skills/sort-feedback/ also has
   assets/              report template
-  references/          methods and sources
   scripts/             prep_feedback.py, check_triage.py, tests/
-  evals/               eval prompts, cases and trigger queries
 ```
 
 See [CHANGELOG.md](CHANGELOG.md) for release notes.

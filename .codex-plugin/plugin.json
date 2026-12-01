@@ -1,7 +1,7 @@
 {
   "name": "good-brain",
-  "version": "0.1.0",
-  "description": "Skills that help an AI agent think well about input: take good feedback, push back on weak feedback.",
+  "version": "0.2.0",
+  "description": "Four small skills that help an AI agent check its work before saying done, ask when it matters, judge claims by evidence and sort community feedback.",
   "author": {
     "name": "ninkld804-dev",
     "url": "https://github.com/ninkld804-dev"
@@ -11,6 +11,9 @@
   "license": "MIT",
   "keywords": [
     "thinking",
+    "verification",
+    "clarifying-questions",
+    "sycophancy",
     "feedback",
     "triage",
     "community",
@@ -21,13 +24,14 @@
     "com.openai": {
       "interface": {
         "displayName": "good-brain",
-        "shortDescription": "Take good feedback, push back on weak feedback",
+        "shortDescription": "Check work, ask when it matters, judge by evidence",
         "developerName": "ninkld804-dev",
         "category": "Productivity",
         "websiteURL": "https://github.com/ninkld804-dev/gb-good-brain",
         "defaultPrompt": [
-          "Sort these comments about my project: what to fix, what needs evidence, what to decline.",
-          "Triage this GitHub issue list and draft short replies."
+          "Use check-before-done on this task and report what you verified.",
+          "Use judge-by-evidence: am I right about this?",
+          "Sort these comments about my project: what to fix, what needs evidence, what to decline."
         ]
       }
     }
