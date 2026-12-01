@@ -1,0 +1,4 @@
+interface:
+  display_name: "ask-when-it-matters"
+  short_description: "Ask the few questions that change the result, assume and state the rest"
+  default_prompt: "Use $ask-when-it-matters on this request: check what you can find out yourself, ask only what would change the result, and state any assumption you make."

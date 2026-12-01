@@ -1,0 +1,58 @@
+[
+  {
+    "query": "this request is vague, I said 'clean up the data' and it could mean a few things, what should you do before starting?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want you to delete the old records but I haven't said which ones are old, ask me if you need to",
+    "should_trigger": true
+  },
+  {
+    "query": "make sure you ask before guessing on anything unclear in this task",
+    "should_trigger": true
+  },
+  {
+    "query": "update the pricing page for the new plan, details are in my head, figure out what you can first and ask me only what you need",
+    "should_trigger": true
+  },
+  {
+    "query": "write the invoice tax code for our shop, I didn't say which country",
+    "should_trigger": true
+  },
+  {
+    "query": "run this overnight job while I'm asleep, and note any assumptions you make",
+    "should_trigger": true
+  },
+  {
+    "query": "stop guessing what I mean, tell me when something is ambiguous",
+    "should_trigger": true
+  },
+  {
+    "query": "send the update to everyone, you know who I mean",
+    "should_trigger": true
+  },
+  {
+    "query": "rename the variable x to count in utils.py",
+    "should_trigger": false
+  },
+  {
+    "query": "what is the capital of Australia?",
+    "should_trigger": false
+  },
+  {
+    "query": "write a haiku about autumn",
+    "should_trigger": false
+  },
+  {
+    "query": "fix the failing test in tests/test_cart.py, the error message is pasted above",
+    "should_trigger": false
+  },
+  {
+    "query": "summarize this article in three bullet points",
+    "should_trigger": false
+  },
+  {
+    "query": "translate this paragraph to French",
+    "should_trigger": false
+  }
+]

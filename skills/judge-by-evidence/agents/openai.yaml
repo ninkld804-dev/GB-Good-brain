@@ -1,0 +1,4 @@
+interface:
+  display_name: "judge-by-evidence"
+  short_description: "Keep answers tied to evidence, not to who pushes or how sure they sound"
+  default_prompt: "Use $judge-by-evidence to judge my claim: restate it as a question, give a verdict with its basis and confidence, and tell me what evidence would change it."

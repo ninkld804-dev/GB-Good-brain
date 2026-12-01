@@ -1,0 +1,4 @@
+interface:
+  display_name: "check-before-done"
+  short_description: "Define done, verify with evidence, report honestly"
+  default_prompt: "Use $check-before-done on this task: write what done means first, check the result against real evidence, and report what is verified, what is not, and what I should know."

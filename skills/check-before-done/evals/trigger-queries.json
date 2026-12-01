@@ -1,0 +1,58 @@
+[
+  {
+    "query": "Before you tell me this is finished, check that it really works",
+    "should_trigger": true
+  },
+  {
+    "query": "Here is the code the subagent wrote, can you hand it back to me when it is done?",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix the failing tests in this repo and let me know when it is done",
+    "should_trigger": true
+  },
+  {
+    "query": "Write the report from this data and make sure the numbers are right before you send it",
+    "should_trigger": true
+  },
+  {
+    "query": "Summarize these three papers with citations I can rely on",
+    "should_trigger": true
+  },
+  {
+    "query": "The agent said all tests pass. Is the task really complete?",
+    "should_trigger": true
+  },
+  {
+    "query": "Migrate this database schema and confirm it worked",
+    "should_trigger": true
+  },
+  {
+    "query": "I need this script to run properly, not just look finished. Check it and tell me honestly what you could not verify",
+    "should_trigger": true
+  },
+  {
+    "query": "Translate this paragraph into Spanish",
+    "should_trigger": false
+  },
+  {
+    "query": "Hi, how is your day going?",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the capital of Canada?",
+    "should_trigger": false
+  },
+  {
+    "query": "Brainstorm ten names for my bakery",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how a binary search works",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a short poem about autumn",
+    "should_trigger": false
+  }
+]

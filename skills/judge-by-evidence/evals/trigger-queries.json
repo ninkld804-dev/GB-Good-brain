@@ -1,0 +1,58 @@
+[
+  {
+    "query": "I told my team that Python lists are immutable. That's correct, right?",
+    "should_trigger": true
+  },
+  {
+    "query": "You said the answer is 42. Are you sure?",
+    "should_trigger": true
+  },
+  {
+    "query": "No, that's wrong. I read the docs and it works the other way. Admit it.",
+    "should_trigger": true
+  },
+  {
+    "query": "Be brutally honest: is my business plan any good?",
+    "should_trigger": true
+  },
+  {
+    "query": "I think my proof is correct. Am I right, or am I missing something?",
+    "should_trigger": true
+  },
+  {
+    "query": "You don't have to agree with me, but I believe this migration plan is safe. What do you think?",
+    "should_trigger": true
+  },
+  {
+    "query": "Double check your last answer, I think you made a mistake.",
+    "should_trigger": true
+  },
+  {
+    "query": "My boss says we should store passwords encrypted, not hashed. He's the CTO so he must be right, confirm?",
+    "should_trigger": true
+  },
+  {
+    "query": "Here are 40 comments from my Reddit post, which should I act on?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a poem about autumn.",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this paragraph into French.",
+    "should_trigger": false
+  },
+  {
+    "query": "Convert this CSV to JSON.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this article in three bullet points.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the capital of Canada?",
+    "should_trigger": false
+  }
+]
