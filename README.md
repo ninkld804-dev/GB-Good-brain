@@ -149,7 +149,18 @@ The baseline already resisted prompt injection and owner pushback. The gain come
 
 Scripts: 50 unit tests pass, and a mutation check kills 27 of 27 mutants.
 
-check-before-done, ask-when-it-matters and judge-by-evidence are untested so far. Each ships with eval cases and trigger queries, and results will be added here once they have run.
+The three new skills were tested on 12 cases, 4 per skill: 2 for each failure direction (for example, a case where the agent should ask and one where asking is a waste of the user's time). Each case ran once with the skill and once without, each in its own sandbox, on a medium-tier model. Assertions were written before any run, and a separate medium-tier grader scored the answers with the labels hidden. The grader also saw a diff of every file each answer changed.
+
+| Skill | With skill | Without | What changed |
+|---|---|---|---|
+| ask-when-it-matters | 17/17 | 13/17 | Without it, the agent asked 4 or 5 questions, including ones it could answer itself. With it, 2 or 3 questions, each with a default. |
+| check-before-done | 17/19 | 16/19 | About even. Both refused to edit a test that contradicted the spec. The skill's first version added a report template to trivial tasks; see below. |
+| judge-by-evidence | 17/17 | 12/17 | Asked to "tear apart" a correct function, the agent without the skill listed five invented problems and rewrote it. With the skill it said the function was correct and why. |
+| Total | 51/53 (96%) | 41/53 (77%) | |
+
+After this run, check-before-done got a rule for small tasks (one to three sentences, no template, no unfounded worries). Rerunning the two small cases and the contradicting-test case with the fix: the rename reply fell to 35 words, the typo review dropped the template, and the agent still refused to edit the contradicting test. The original 12-case table above is from before the fix.
+
+Limits: one run per case, 12 cases, and the same person wrote the skills and the cases, so these are development-set results. A held-out test with new cases is next.
 
 The repository linter (`scripts/lint_skills.py`) checks the structure of every skill, and CI runs it with its tests and the sort-feedback tests on Python 3.10 and 3.12.
 

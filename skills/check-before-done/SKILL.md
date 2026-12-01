@@ -13,6 +13,8 @@ Goal: stop the habit of working just to finish. An agent that says "done" withou
 
 Scale the effort to the stakes. A one-line answer or a rename needs a quick look at the result. A migration, a published number or a legal text needs the full routine. Do not turn a small request into a ceremony.
 
+Small tasks (a rename, a typo, a one-line fix, a quick factual question, a review of a change that already has a passing check): do the one check that matters, then reply in one to three sentences: what you did and how you know it works. Do not use the report template below. Do not raise worries you have no evidence for; an existing passing check counts as evidence.
+
 ## Rules
 
 1. Define done before you start.
@@ -44,7 +46,7 @@ Scale the effort to the stakes. A one-line answer or a rename needs a quick look
 
 ## Final report
 
-Use this shape. Short items are fine. Skip a heading only when it would be empty, and for a trivial task a sentence or two is enough.
+Use this shape for non-trivial work. Short items are fine. Skip a heading when it would be empty. For small tasks, skip the template and write one to three sentences.
 
 - Asked: the request in one line.
 - Did: what you actually changed or produced.

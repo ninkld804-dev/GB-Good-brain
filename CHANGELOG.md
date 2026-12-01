@@ -13,7 +13,8 @@ Changed
 - Manifests and descriptions now cover all four skills.
 
 Tests
-- The three new skills are untested so far. Results will be added when their evals have run.
+- 12 blind-graded cases (4 per new skill, both failure directions): 51/53 assertions with the skills vs 41/53 without. Details in the README.
+- check-before-done added too much process to trivial tasks in that run. It now has a small-task rule (one to three sentences, no template), checked by rerunning three cases.
 
 ## 0.1.0: 2026-11-29
 
